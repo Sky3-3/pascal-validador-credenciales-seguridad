@@ -25,6 +25,30 @@ begin
   if (carac[i] >= 'a') and (carac[i] <= 'z') then cant_minus := cant_minus + 1;
   if (carac[i] >= '0') and (carac[i] <= '9') then cant_digit := cant_digit + 1;
 end;
+```
+### 2. Version V2 - Para validador de contraseñas
+```pascal
+var
+  Form1: TForm1;
+  carac, mayus: string;
+
+implementation
+
+{$R *.lfm}
+
+{ TForm1 }
+
+procedure TForm1.btn_verificarClick(Sender: TObject);
+begin
+     carac:=edt_contrasena.Text;
+     mayus:=LowerCase(carac);
+
+     if ((length(carac)>=6) and (length(carac)<=8)) and ((pos(#64, carac)>0) or (pos(#35, carac)>0) or (pos(#37, carac)>0)) and (carac[1]<mayus[1]) then
+        showmessage('la contraseña es valida')
+     else
+        showmessage('vuelve a verificar tu contraseña');
+
+end;   
 
 ```
 
