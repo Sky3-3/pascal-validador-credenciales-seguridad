@@ -1,0 +1,51 @@
+object Form1: TForm1
+  Left = 313
+  Height = 169
+  Top = 216
+  Width = 433
+  Caption = 'Form1'
+  ClientHeight = 169
+  ClientWidth = 433
+  DesignTimePPI = 120
+  LCLVersion = '4.6.0.0'
+  object btn_verificar: TButton
+    Left = 224
+    Height = 30
+    Top = 120
+    Width = 159
+    AutoSize = True
+    Caption = 'Verificar Contraseña'
+    TabOrder = 0
+    OnClick = btn_verificarClick
+  end
+  object edt_contrasena: TEdit
+    Left = 200
+    Height = 28
+    Top = 72
+    Width = 208
+    TabOrder = 1
+  end
+  object lblpass: TLabel
+    Left = 24
+    Height = 28
+    Top = 72
+    Width = 155
+    AutoSize = False
+    Caption = 'Ingrese una contraseña:'
+  end
+  object lblusuario: TLabel
+    Left = 24
+    Height = 28
+    Top = 24
+    Width = 155
+    AutoSize = False
+    Caption = 'Ingrese un usuario:'
+  end
+  object edt_user: TEdit
+    Left = 200
+    Height = 28
+    Top = 24
+    Width = 208
+    TabOrder = 2
+  end
+end
